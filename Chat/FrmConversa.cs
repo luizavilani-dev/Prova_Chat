@@ -44,9 +44,9 @@ namespace Chat
         public void ReceberMensagem(string usuario, string texto)
         {
             if (usuario == nome)
-                txtHistorico.AppendText($"Você :: {texto}\n");
+                txtHistorico.AppendText($"Você : {texto}\n");
             else
-                txtHistorico.AppendText($"{usuario} :: {texto}\n");
+                txtHistorico.AppendText($"{usuario} : {texto}\n");
         }
 
         private void txtMensagem_TextChanged(object sender, EventArgs e)
